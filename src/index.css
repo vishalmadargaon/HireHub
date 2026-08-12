@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/googlesans/v58/4UaGrENHsxJlGDuGo1OIlL3Owp4.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/googlesans/v58/4UaErENHsxJlGDuGo1OIlL3K3g8q6w.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/googlesans/v58/4UaErENHsxJlGDuGo1OIlL3K3g8q6w.woff2') format('woff2');
+}
+
+*:not(.odometer-font) {
+  font-family: 'Google Sans', 'Google Sans Text', 'Product Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+html, body, button, input, select, textarea {
+  font-family: 'Google Sans', 'Google Sans Text', 'Product Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer utilities {
+  .liquid-metal {
+    background: linear-gradient(135deg, #f3f4f6 0%, #9ca3af 45%, #ffffff 50%, #9ca3af 55%, #374151 100%);
+    background-size: 200% 200%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: liquidShimmer 8s ease infinite;
+  }
+
+  .liquid-metal-gold {
+    background: linear-gradient(135deg, #fef08a 0%, #eab308 45%, #ffffff 50%, #ca8a04 55%, #713f12 100%);
+    background-size: 200% 200%;
+    border: 1px solid rgba(254, 240, 138, 0.3);
+    animation: liquidShimmer 8s ease infinite;
+  }
+
+  .glass-panel {
+    background: rgba(18, 18, 22, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-panel-light {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(203, 213, 225, 0.8);
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  }
+
+  .glass-panel-hover {
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-panel-hover:hover {
+    background: rgba(28, 28, 36, 0.85);
+    border-color: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  }
+
+  .odometer-font {
+    font-family: 'JetBrains Mono', 'Courier New', Courier, monospace;
+    letter-spacing: -1px;
+  }
+}
+
+@keyframes liquidShimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(148, 163, 184, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+body {
+  font-family: 'Google Sans', 'Google Sans Text', 'Product Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Headers, titles, buttons, and form inputs stay upright (non-italic) */
+h1, h2, h3, h4, h5, h6,
+.not-italic,
+button,
+input,
+select,
+textarea,
+thead th,
+.font-bold-header {
+  font-style: normal;
+}

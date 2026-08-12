@@ -1,0 +1,6 @@
+{
+  "name": "HireHub Job Application Dashboard",
+  "description": "An interactive recruiter candidate tracking & analytics dashboard with light/dark theme support, live analytical charts, and WebGL 3D flow background.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
